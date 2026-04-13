@@ -30,6 +30,7 @@ A curated list of awesome links related to application security related to the e
 
 ## WAF for NGINX. Protect APIs, applications and microservices
 
+- [BunkerWeb](https://github.com/bunkerity/bunkerweb) - Open-source, next-generation Web Application Firewall (WAF) built on NGINX. [Website](https://www.bunkerweb.io) - [Documentation](https://docs.bunkerweb.io/latest/)
 - [mod_security](https://github.com/SpiderLabs/ModSecurity-nginx) - mod_security for NGINX
 - [naxsi](https://github.com/nbs-system/naxsi) - NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX.
 - [NGINX 3rd Party Modules](https://www.nginx.com/resources/wiki/modules/) -  a list of third-party modules (including security-related) for NGINX and NGINX Plus, created and maintained by members of the NGINX community
@@ -47,7 +48,6 @@ A curated list of awesome links related to application security related to the e
 
 - [SEnginx](https://github.com/NeusoftSecurity/SEnginx) - Security-Enhanced nginx
 - [lua-resty-waf](https://github.com/p0pr0ck5/lua-resty-waf) - High-performance WAF built on the OpenResty stack
-- [bunkerized-nginx](https://github.com/bunkerity/bunkerized-nginx) - nginx based Docker image secure by default.
 
 ## Other
 
