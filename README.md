@@ -50,6 +50,7 @@ A curated list of awesome links related to application security related to the e
 - [bunkerized-nginx](https://github.com/bunkerity/bunkerized-nginx) - nginx based Docker image secure by default.
 
 ## Other
+- [ngx_http_securelog_module](https://github.com/no1xpert/ngx_http_securelog_module) - Real-time AES-256-GCM / GPG encrypted access logging. Plaintext never touches disk. SHA-256 key integrity verification at startup.
 
 - [Secure nginx config. GIST](https://gist.github.com/plentz/6737338) - nginx configuration for improved security and performance
 
